@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/Vilisov-BBD/precache-manifest.7b06731dde8db0e63686416367de6450.js"
+  "/Vilisov-BBD/precache-manifest.38b739cbd1f27abc5977b84ee8c0f304.js"
 );
 
 self.addEventListener('message', (event) => {

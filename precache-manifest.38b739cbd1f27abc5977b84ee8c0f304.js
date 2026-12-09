@@ -1,23 +1,23 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "90dd3d26b8333f1f15866183971c0a70",
+    "revision": "7c031f8ea8e11f0dd677095a76ab07f9",
     "url": "/Vilisov-BBD/index.html"
   },
   {
-    "revision": "6be90af8a90582a7f16c",
+    "revision": "a5d94bfbbc5a87edb806",
     "url": "/Vilisov-BBD/static/css/main.821ab550.chunk.css"
   },
   {
-    "revision": "4bc2ebdcd2a3990b7f0c",
-    "url": "/Vilisov-BBD/static/js/2.a41f20df.chunk.js"
+    "revision": "9ef9c3e2aff0e1409f72",
+    "url": "/Vilisov-BBD/static/js/2.c2f797ab.chunk.js"
   },
   {
     "revision": "3a2ea33e8a131b8b33cb161570e8658e",
-    "url": "/Vilisov-BBD/static/js/2.a41f20df.chunk.js.LICENSE.txt"
+    "url": "/Vilisov-BBD/static/js/2.c2f797ab.chunk.js.LICENSE.txt"
   },
   {
-    "revision": "6be90af8a90582a7f16c",
-    "url": "/Vilisov-BBD/static/js/main.373ba4b5.chunk.js"
+    "revision": "a5d94bfbbc5a87edb806",
+    "url": "/Vilisov-BBD/static/js/main.649bfbf5.chunk.js"
   },
   {
     "revision": "96b3f27189aabded3c76",
