@@ -11,6 +11,9 @@ import SharePagesGenerator from './components/SharePagesGenerator'
 import 'styles/index.sass'
 
 
+const URL_PATH = '/Vilisov-BBD'
+
+
 export default class App extends React.Component {
   constructor(props) {
     super(props)
@@ -23,12 +26,12 @@ export default class App extends React.Component {
     }
 
     if (amount)
-      window.history.replaceState({}, document.title, `/ubi?amount=${this.state.amount + .5}`)
+      window.history.replaceState({}, document.title, `${URL_PATH}?amount=${this.state.amount + .5}`)
     else
       if (page)
-        window.history.replaceState({}, document.title, `/ubi?page=${this.state.page + .5}`)
+        window.history.replaceState({}, document.title, `${URL_PATH}?page=${this.state.page + .5}`)
       else
-        window.history.replaceState({}, document.title, "/ubi")
+        window.history.replaceState({}, document.title, URL_PATH)
   }
 
   render = () =>
