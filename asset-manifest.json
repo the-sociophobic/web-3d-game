@@ -1,17 +1,17 @@
 {
   "files": {
     "main.css": "/web-3d-game/static/css/main.ea390066.chunk.css",
-    "main.js": "/web-3d-game/static/js/main.5751e9b3.chunk.js",
-    "main.js.map": "/web-3d-game/static/js/main.5751e9b3.chunk.js.map",
-    "runtime-main.js": "/web-3d-game/static/js/runtime-main.16c935c1.js",
-    "runtime-main.js.map": "/web-3d-game/static/js/runtime-main.16c935c1.js.map",
-    "static/js/2.0dd92eba.chunk.js": "/web-3d-game/static/js/2.0dd92eba.chunk.js",
-    "static/js/2.0dd92eba.chunk.js.map": "/web-3d-game/static/js/2.0dd92eba.chunk.js.map",
+    "main.js": "/web-3d-game/static/js/main.c8a71b31.chunk.js",
+    "main.js.map": "/web-3d-game/static/js/main.c8a71b31.chunk.js.map",
+    "runtime-main.js": "/web-3d-game/static/js/runtime-main.19512cfe.js",
+    "runtime-main.js.map": "/web-3d-game/static/js/runtime-main.19512cfe.js.map",
+    "static/js/2.5cc0e0ae.chunk.js": "/web-3d-game/static/js/2.5cc0e0ae.chunk.js",
+    "static/js/2.5cc0e0ae.chunk.js.map": "/web-3d-game/static/js/2.5cc0e0ae.chunk.js.map",
     "index.html": "/web-3d-game/index.html",
-    "precache-manifest.d91801d22f643c7a7c1198d62bbe3476.js": "/web-3d-game/precache-manifest.d91801d22f643c7a7c1198d62bbe3476.js",
+    "precache-manifest.d1fb672efdc24e7578b4cf6ab70dab99.js": "/web-3d-game/precache-manifest.d1fb672efdc24e7578b4cf6ab70dab99.js",
     "service-worker.js": "/web-3d-game/service-worker.js",
     "static/css/main.ea390066.chunk.css.map": "/web-3d-game/static/css/main.ea390066.chunk.css.map",
-    "static/js/2.0dd92eba.chunk.js.LICENSE.txt": "/web-3d-game/static/js/2.0dd92eba.chunk.js.LICENSE.txt",
+    "static/js/2.5cc0e0ae.chunk.js.LICENSE.txt": "/web-3d-game/static/js/2.5cc0e0ae.chunk.js.LICENSE.txt",
     "static/media/Astronaut.glb": "/web-3d-game/static/media/Astronaut.ac9701ba.glb",
     "static/media/index.sass": "/web-3d-game/static/media/og-generated.021a61e5.png",
     "static/media/VoxelGuy.glb": "/web-3d-game/static/media/VoxelGuy.3119f9c6.glb",
@@ -27,9 +27,9 @@
     "static/media/tree.glb": "/web-3d-game/static/media/tree.46613934.glb"
   },
   "entrypoints": [
-    "static/js/runtime-main.16c935c1.js",
-    "static/js/2.0dd92eba.chunk.js",
+    "static/js/runtime-main.19512cfe.js",
+    "static/js/2.5cc0e0ae.chunk.js",
     "static/css/main.ea390066.chunk.css",
-    "static/js/main.5751e9b3.chunk.js"
+    "static/js/main.c8a71b31.chunk.js"
   ]
 }

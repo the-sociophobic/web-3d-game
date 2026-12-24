@@ -1,27 +1,27 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "8712c10e2ac09116024d94954dad7bab",
+    "revision": "75c0cc4ceff93aae99c65d3099ff51e4",
     "url": "/web-3d-game/index.html"
   },
   {
-    "revision": "296adc2fae4b7b67bdd1",
+    "revision": "a89eef6466b4df8ac192",
     "url": "/web-3d-game/static/css/main.ea390066.chunk.css"
   },
   {
-    "revision": "af44d299805477af0aa0",
-    "url": "/web-3d-game/static/js/2.0dd92eba.chunk.js"
+    "revision": "0fbc5a34262f257eb6ce",
+    "url": "/web-3d-game/static/js/2.5cc0e0ae.chunk.js"
   },
   {
     "revision": "3a2ea33e8a131b8b33cb161570e8658e",
-    "url": "/web-3d-game/static/js/2.0dd92eba.chunk.js.LICENSE.txt"
+    "url": "/web-3d-game/static/js/2.5cc0e0ae.chunk.js.LICENSE.txt"
   },
   {
-    "revision": "296adc2fae4b7b67bdd1",
-    "url": "/web-3d-game/static/js/main.5751e9b3.chunk.js"
+    "revision": "a89eef6466b4df8ac192",
+    "url": "/web-3d-game/static/js/main.c8a71b31.chunk.js"
   },
   {
-    "revision": "0af9fcbbc4c57a0f1669",
-    "url": "/web-3d-game/static/js/runtime-main.16c935c1.js"
+    "revision": "c2288a742c1cc0b491ce",
+    "url": "/web-3d-game/static/js/runtime-main.19512cfe.js"
   },
   {
     "revision": "ac9701ba357c298bb34b778abf639644",

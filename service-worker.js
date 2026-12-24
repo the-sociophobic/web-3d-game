@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/web-3d-game/precache-manifest.d91801d22f643c7a7c1198d62bbe3476.js"
+  "/web-3d-game/precache-manifest.d1fb672efdc24e7578b4cf6ab70dab99.js"
 );
 
 self.addEventListener('message', (event) => {
