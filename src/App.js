@@ -11,7 +11,7 @@ import SharePagesGenerator from './components/SharePagesGenerator'
 import 'styles/index.sass'
 
 
-const URL_PATH = '/Vilisov-BBD'
+const URL_PATH = '/web-3d-game'
 
 
 export default class App extends React.Component {
